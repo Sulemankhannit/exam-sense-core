@@ -5,7 +5,7 @@
 
 ## 🚀 What Is Exam Sense AI?
 
-> **RAG-based semantic search and concept retrieval engine over 14,900+ JEE Main PYQs using ChromaDB, Sentence Transformers, and Gemini.**
+> **Intuition-first Socratic RAG tutor for physics and math, built with ChromaDB, Sentence Transformers, Gemini, and Streamlit over 3Blue1Brown lessons.**
 
 ![Exam Sense AI Preview](Screenshot%202026-02-05%20200819.png)
 
