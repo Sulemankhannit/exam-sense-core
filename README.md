@@ -1,9 +1,13 @@
-# 🧠 Exam Sense AI — The Intuition Engine  
+﻿# 🧠 Exam Sense AI — The Intuition Engine  
 > **“Don’t memorize. Understand.”**
 
 ---
 
 ## 🚀 What Is Exam Sense AI?
+
+> **RAG-based semantic search and concept retrieval engine over 14,900+ JEE Main PYQs using ChromaDB, Sentence Transformers, and Gemini.**
+
+![Exam Sense AI Preview](Screenshot%202026-02-05%20200819.png)
 
 Exam Sense AI is **not** a traditional AI tutor.
 
@@ -75,6 +79,16 @@ Exam Sense AI uses:
 
 This is a **full ETL + RAG pipeline**, not a wrapper.
 
+```mermaid
+flowchart LR
+    Miner["miner.py (Extract)"] --> Refinery["refinery.py (Clean & Chunk)"]
+    Refinery --> Engine["engine.py (Embed & Index)"]
+    Engine --> Chroma[("ChromaDB Vector Store")]
+    User["Streamlit UI (app.py)"] -->|Query| Chroma
+    Chroma -->|Top-K Concepts| Gemini["Google Gemini API"]
+    Gemini -->|Socratic Explanation| User
+```
+
 ### Pipeline
 
 1. **Extract** — Scrape intuition-rich educational sources
@@ -94,7 +108,6 @@ This is a **full ETL + RAG pipeline**, not a wrapper.
 - **Frontend:** Streamlit
 
 
-````markdown
 ## 🚀 Installation & Setup
 
 ### 1. Clone Repository
@@ -182,5 +195,4 @@ app.py       → Streamlit UI + RAG logic
 
 **Developed by:** Suleman Khan & Sahil Rizvi
 
-```
 
